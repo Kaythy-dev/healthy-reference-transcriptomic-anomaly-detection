@@ -1,0 +1,6 @@
+diagnostic,metric,before_correction_auc,after_correction_auc,n_healthy_holdout,n_primary_tumours,pca_components_before,pca_components_after,variance_explained_before,variance_explained_after,overlapping_tissue_labels,max_abs_gene_variance_change,median_abs_gene_variance_change
+healthy_source_classifier_auc,source,0.9999918837756676,0.43781348916484053,1221.0,,,,,,,,
+TCGA_TARGET_tumour_vs_heldout_healthy_auc,Q,0.955751799788497,0.9559181623401807,111.0,8502.0,1340.0,1368.0,0.9500232762113654,0.9500514420608266,,,
+TCGA_TARGET_tumour_vs_heldout_healthy_auc,T2,0.9516075708736259,0.9534312011376231,111.0,8502.0,1340.0,1368.0,0.9500232762113654,0.9500514420608266,,,
+healthy_tissue_label_overlap_between_sources,primary disease or tissue,,,,,,,,,0.0,,
+within_TCGA_TARGET_gene_variance_invariance,variance,,,,,,,,,,2.8910207561239076e-13,1.2212453270876722e-15
