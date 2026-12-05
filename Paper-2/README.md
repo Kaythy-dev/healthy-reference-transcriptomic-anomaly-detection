@@ -9,7 +9,6 @@ Contents
 - `notebooks/` – Jupyter notebooks
 - `results/` – Analysis outputs and exported tables
 - `figures/` – Figures used in the manuscript
-- `manuscript/` – Manuscript and supplementary materials
 - `environment/` – Software dependencies and environment specifications
 
 Relationship to Paper 1
